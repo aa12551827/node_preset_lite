@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.DS_Store
+Thumbs.db
+
+# Blender backup files
+*.blend1
+*.blend2
+*.blend3
+
+# presets (user data, do not commit)
+presets/

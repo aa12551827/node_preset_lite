@@ -1,0 +1,19 @@
+schema_version = "1.0.0"
+
+id = "node_preset_lite"
+version = "1.4.0"
+name = "Daniel 的节点预设"
+tagline = "保存节点选择为全局预设，跨文件一键插入"
+maintainer = "Blender-Daniel"
+type = "add-on"
+
+tags = ["Node", "Material"]
+
+blender_version_min = "5.0.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+
+copyright = ["2026 Blender-Daniel"]
+
+[permissions]
+files = "保存/读取节点预设 JSON 文件到扩展用户目录"
